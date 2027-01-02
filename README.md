@@ -1,44 +1,38 @@
-# Q1 2027 Robotics, Teleoperation, ROS 2 & Embodied-AI Hiring Benchmark
+# Q1 2027 Robotics, Teleoperation & Embodied-AI Hiring Benchmark (Updated 2027-01-02)
 
-Live open dataset and CLI benchmark tracking hands-on robotics, teleoperation, autonomous vehicle, drone, simulation, and remote robotics AI evaluation roles, refreshed daily from tracked employer job boards by [RobotTraining.jobs](https://robottraining.jobs/robot-training-jobs-report?utm_source=github&utm_medium=offsite_benchmark&utm_campaign=q1_2027_robotics).
+Open CC BY 4.0 benchmark tracking live hourly pay and hiring demand across robotics technicians, teleoperators, autonomous vehicle operators, commercial drone pilots (FAA Part 107), ROS 2 engineers, and physical-AI data-collection workers, ahead of the Monday January 4, 2027 Q1 hiring restart.
 
-**Snapshot verified 2026-12-26 (live JSON at `/roles.json` and `/pay.json`, CC BY 4.0):**
-- **Open postings:** 1,806 across 112 tracked robotics, AV, drone, and embodied-AI employers
-- **7-day hiring velocity:** 448 new postings added on already-tracked employer boards (4-week average: 40 new roles/week)
+- **Snapshot Date:** 2027-01-02 (refreshed daily from employer ATS boards)
+- **Live Open Roles:** **1,837** across **109 employers** in **58 countries** (**1,129 US roles**)
+- **Pay-Disclosed Roles:** **528** | **Median Hourly Pay:** **$31.45/hr USD** (remote robotics/ROS 2/UAS specialist AI-training contracts pay **$40-$250/hr**)
+- **Archival DOI (Zenodo v2.2.0):** https://doi.org/10.5281/zenodo.25890843
+- **Live Open JSON Feed (No Auth):** `https://robottraining.jobs/feeds/jobs.json`
+- **Zero-Auth Remote MCP Server:** `https://robottraining.jobs/api/mcp`
 
-## Advertised Hourly Pay by Track (Live Market Median)
+## Category Breakdown (2027-01-02)
 
-| Track | Open Postings | Median Hourly Pay | Typical Band | Live Board Link |
-| --- | ---: | ---: | --- | --- |
-| Robot Task Evaluation & QA | 10 | $50/hr | $35-$115/hr | [Browse roles](https://robottraining.jobs/roles/robot-qa-eval?utm_source=github&utm_medium=offsite_benchmark&utm_campaign=q1_2027_robotics) |
-| Robot Teleoperation | 86 | $30/hr | $30-$35/hr | [Browse roles](https://robottraining.jobs/roles/teleoperation?utm_source=github&utm_medium=offsite_benchmark&utm_campaign=q1_2027_robotics) |
-| Robot Fleet Operations | 806 | $30/hr | $25-$60/hr | [Browse roles](https://robottraining.jobs/roles/fleet-ops?utm_source=github&utm_medium=offsite_benchmark&utm_campaign=q1_2027_robotics) |
-| AV & Drone Operators | 580 | $30/hr | $25-$50/hr | [Browse roles](https://robottraining.jobs/roles/av-drone-operator?utm_source=github&utm_medium=offsite_benchmark&utm_campaign=q1_2027_robotics) |
-| Data & Demonstration Collection | 99 | $30/hr | $25-$45/hr | [Browse roles](https://robottraining.jobs/roles/demonstration-collection?utm_source=github&utm_medium=offsite_benchmark&utm_campaign=q1_2027_robotics) |
-| Embodied-AI Data Annotation | 35 | $30/hr | $25-$40/hr | [Browse roles](https://robottraining.jobs/roles/embodied-annotation?utm_source=github&utm_medium=offsite_benchmark&utm_campaign=q1_2027_robotics) |
-| Egocentric & Wearable Capture | 190 | $7/hr | $6-$24/hr | [Browse roles](https://robottraining.jobs/roles/egocentric-wearable?utm_source=github&utm_medium=offsite_benchmark&utm_campaign=q1_2027_robotics) |
+| Role Category | Live Open Roles | Median Pay (USD/hr) | Typical Band (p25-p75) | Live Hub |
+|---|---:|---:|---|---|
+| Robot Fleet Operations & Field Service | 812 | $30/hr | $25-$60/hr | https://robottraining.jobs/robotics-jobs-by-trade?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart |
+| Autonomous Vehicle & Drone Operators | 588 | $30/hr | $25-$45/hr | https://robottraining.jobs/drone-operator-jobs?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart |
+| Egocentric & Wearable Video Capture | 186 | $8/hr | $6-$25/hr | https://robottraining.jobs/roles/egocentric-wearable?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart |
+| Data & Demonstration Collection | 102 | $30/hr | $20-$40/hr | https://robottraining.jobs/robotics-data-collection-jobs?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart |
+| Robot Teleoperation | 87 | $30/hr | $30-$35/hr | https://robottraining.jobs/roles/teleoperation?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart |
+| Embodied-AI Data Annotation | 51 | $30/hr | $25-$40/hr | https://robottraining.jobs/robotics-data-collection-jobs?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart |
+| Robot Task Evaluation & QA / ROS 2 | 11 | $35/hr | $30-$115/hr | https://robottraining.jobs/robotics-engineer-ai-training-jobs?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart |
 
-## Remote Contract Tracks for Robotics, ROS 2, Simulation & RL Engineers
+## Highest-Paying Active Tracks & Candidate Alerts (Q1 2027)
 
-Alongside on-site robotics and teleoperation roles, vetted AI labs run flexible remote contracts (10+ hrs/week or 20-30 min expert sessions) for robotics, ROS 2, Isaac Sim / MuJoCo / Gazebo, CAD, and mechanical/electrical engineers:
+- **Remote Robotics, ROS 2, Simulation & UAS AI-Training Contracts ($40-$250/hr):** https://robottraining.jobs/robotics-engineer-ai-training-jobs?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart
+- **US Robotics Technician & Automation Maintenance by Trade (9 Trades):** https://robottraining.jobs/robotics-jobs-by-trade?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart
+- **Commercial Drone Operator Jobs & Free FAA Part 107 Practice Test:** https://robottraining.jobs/drone-operator-jobs?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart | https://robottraining.jobs/part-107-practice-test?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart
+- **45-Second Teleop Pay & Screen-Readiness Estimator:** https://robottraining.jobs/tools/teleop-pay-and-screen-estimator?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart
+- **Free Weekly Robotics & Teleop Job Alerts:** https://robottraining.jobs/alerts?utm_source=github-benchmark&utm_medium=readme&utm_campaign=jan2027-q1-restart
 
-- **Remote Robotics, Simulation & AI Evaluation Tracks ($50-$150/hr + $44-$300 paid hardware expert interviews):** [robottraining.jobs/robotics-engineer-ai-training-jobs](https://robottraining.jobs/robotics-engineer-ai-training-jobs?utm_source=github&utm_medium=offsite_benchmark&utm_campaign=q1_2027_robotics)
-- **Remote CAD, CNC & Mechanical Robotics Design Roles:** [robottraining.jobs/robotics-cad-jobs](https://robottraining.jobs/robotics-cad-jobs?utm_source=github&utm_medium=offsite_benchmark&utm_campaign=q1_2027_robotics)
-- **Full Live Hiring Report & Methodology (CC BY 4.0):** [robottraining.jobs/robot-training-jobs-report](https://robottraining.jobs/robot-training-jobs-report?utm_source=github&utm_medium=offsite_benchmark&utm_campaign=q1_2027_robotics)
+## Top Hiring Employers on File (2027-01-02)
 
-## Pull Live Data in Python or CLI
+TSMG (679), Tesla (181), Amazon (126), YPAI (120), Amazon Prime Air (94), Transdev (54), HireArt (35), Zoox (27), Figure AI (26), Formic (26), Symbotic (24), micro1 (24), Moove (23), Ocado Group (19), Anduril Industries (16), Avride (15), Saronic (14), DoorDash Labs (13), Gatik (13), Zipline (13), ISEE (13), Path Robotics (10), Exotec (10), Shield AI (10), Aurora Innovation (9).
 
-```bash
-pip install -U robottraining-jobs
-robottraining-jobs benchmark
-```
+## Quick Python Fetch
 
-Or run the standalone fetcher in this repo:
-
-```bash
-python3 fetch_benchmark.py
-```
-
-- **Zenodo Open Dataset (v2.1.0):** DOI `10.5281/zenodo.25652715` (https://zenodo.org/records/25652715)
-- **PyPI Package (`v1.1.0`):** https://pypi.org/project/robottraining-jobs/1.1.0/
-- **License:** Data under CC BY 4.0; code under MIT.
+Run `python3 fetch_benchmark.py` to pull the live JSON snapshot directly from `https://robottraining.jobs/feeds/jobs.json`.
